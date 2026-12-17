@@ -59,14 +59,15 @@ a {
 .linkedin-link:hover {
   cursor: pointer;
   text-decoration: underline;
+
 }
 
 
 
 .resume-link {
-  margin-left: 800px;
-  margin-right: 15px;
   margin-top: 0px;
+  margin-left: 975px;
+  margin-right: 0;
 }
 
 .linkedin-link {
@@ -80,23 +81,27 @@ a {
    ========================================================================== */
 
 .introduction-and-description {
-  display: inline-block;
-  margin-top: 50px;
-  height: 300px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
   text-align: center;
-  margin-left: 0px;
-  margin-right: 0;
-  padding-left: 80px;
-  padding-right: 100px;
+  padding-left: 300px;
+  padding-right: 300px;
+    
 }
 
 .introduction {
   font-size: 50px;
   font-family: "Hubot Sans";
+  text-align: center;
+  
 }
+
 
 .main-content {
   display: flex;
+  padding-top: 175px;
   margin-bottom: 300px;
 }
 
