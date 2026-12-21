@@ -40,9 +40,6 @@ html {
   scrollbar-width: none;
 }
 
-
-
-
 .introduction-header {
   font-size: 50px;
 }
@@ -54,6 +51,8 @@ html {
 .top-bar {
   display: flex;
   padding-top: 10px;
+  justify-content: space-between;
+  width: 100%;
 }
 
 .name-title {
@@ -68,12 +67,9 @@ html {
 
 }
 
-
-
 .resume-link {
   margin-top: 0px;
-  margin-left: 975px;
-  margin-right: 0;
+  margin-left: auto;
 }
 
 .linkedin-link {
@@ -92,8 +88,6 @@ html {
   flex-direction: column;
   justify-content: center;
   text-align: center;
-  padding-left: 275px;
-  padding-right: 275px;
 }
 
 .introduction {
@@ -103,34 +97,21 @@ html {
   
 }
 
-
-
-
 .main-content {
   display: flex;
   padding-top: 175px;
+  justify-content: center;
+  align-items: center;
+  width: 1000px;
+  margin: 0 auto;
   margin-bottom: 200px;
+  
 }
 
 /* ==========================================================================
    4. Decorations
    ========================================================================== */
-.left-side-bar {
-  display: inline-block;
-  flex: 1 0 0;
-  flex-flow: column;
-  align-items: center;
-  width: min-content;
-  align-content: center;
-  justify-content: space-between;
-  height: 1px;
-  flex-grow: 1;
-  flex-shrink: 0;
-  flex-basis: 0px;
-  position: relative;
-  margin-top: 100px;
-  width: 50%;
-}
+
 
 .github-profile-link {
   white-space: nowrap;
@@ -158,12 +139,13 @@ html {
 }
 
 .project-boxes-container {
-
-  display: block;
+  display: flex;
   height: auto;
-  width: 1200px;
-  margin-left: 100px;
-  margin-right: 100px;
+  width: auto;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  flex-wrap: wrap;
 }
 
 .tic-tac-toe-project,
@@ -173,13 +155,11 @@ html {
 .spotify-api-project{
   border-color: rgb(71, 55, 55);
   border-style: solid;
-  display: inline-block;
   height: 300px;
   width: 560px;
-  contain: strict; /* Makes it so the container doesn't move*/
   border-radius: 15px;
   margin: 10px;
-  transition: transform 0.3s ease; 
+  transition: transform 0.3s ease;
 }
 
 
@@ -204,7 +184,7 @@ html {
 .spotify-api-header{
   font-family: "Hubot Sans";
   display: inline-block;
-  font-size: 40px;
+  font-size: 39px;
   margin-top: 25px;
   margin-left: 30px;
   position: absolute;
