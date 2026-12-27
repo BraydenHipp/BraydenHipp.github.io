@@ -60,17 +60,13 @@ html {
 }
 
 .home-link:hover,
-.resume-link:hover,
 .linkedin-link:hover {
   cursor: pointer;
   text-decoration: underline;
 
 }
 
-.resume-link {
-  margin-top: 0px;
-  margin-left: auto;
-}
+
 
 .linkedin-link {
   margin-left: 10px;
