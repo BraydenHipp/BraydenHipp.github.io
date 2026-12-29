@@ -144,11 +144,11 @@ html {
   flex-wrap: wrap;
 }
 
-.tic-tac-toe-project,
+.agricultural-project,
 .pi-dashboard-project,
 .unit-converter-project,
 .finance-tracker-project, 
-.spotify-api-project{
+.weather-dashboard-project{
   border-color: rgb(71, 55, 55);
   border-style: solid;
   height: 300px;
@@ -156,14 +156,15 @@ html {
   border-radius: 15px;
   margin: 10px;
   transition: transform 0.3s ease;
+  overflow-wrap: break-word;
 }
 
 
-.tic-tac-toe-project:hover,
+.agricultural-project:hover,
 .pi-dashboard-project:hover,
 .unit-converter-project:hover,
 .finance-tracker-project:hover,
-.spotify-api-project:hover {
+.weather-dashboard-project:hover {
   transform: scale(1.05);
   cursor: pointer;
 }
@@ -173,23 +174,24 @@ html {
 ========================================================================== */
 
 
-.tic-tac-toe-header,
+.agricultural-header,
 .pi-dashboard-header,
 .unit-converter-header,
 .finance-tracker-header,
-.spotify-api-header{
+.weather-header{
   font-family: "Hubot Sans";
   display: inline-block;
   font-size: 39px;
   margin-top: 25px;
   margin-left: 30px;
   position: absolute;
+  max-width: 400px;
 }
 
-.tic-tac-toe-description,
+.agricultural-description,
 .pi-dashboard-description,
 .unit-converter-description,
-.spotify-api-description {
+.weather-description {
   margin: 10px;
   text-align: center;
 }
@@ -209,13 +211,13 @@ html {
   padding: 5px;
 }
 
-.tic-tac-toe-icon {
+.agricultural-icon {
   width: 100px;
   display: inline-block;
   padding: 5px;
 }
 
-.radio-waves-icon {
+.weather-icon {
   display: inline-block; 
   width: 80px;
   padding: 10px
